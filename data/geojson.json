@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated": "2026-11-30T08:05:22+02:00",
+  "generated": "2026-12-01T02:58:44+02:00",
   "features": [
     {
       "type": "Feature",
@@ -12,13 +12,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-3115",
+        "id": "gdacs-5626",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
         "description": "On 21/11/2026, a forest fire started in South Africa,  until 27/11/2026.",
-        "updated": "2026-11-30T08:05:22+02:00"
+        "updated": "2026-12-01T02:58:44+02:00"
       }
     },
     {
@@ -31,32 +31,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-3115",
+        "id": "gdacs-5626",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
         "description": "On 18/11/2026, a forest fire started in South Africa,  until 28/11/2026.",
-        "updated": "2026-11-30T08:05:22+02:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.4241,
-          -33.9249
-        ]
-      },
-      "properties": {
-        "id": "gdacs-9601",
-        "type": "flood",
-        "title": "Green flood alert in South Africa",
-        "area": "South Africa",
-        "severity": "WATCH",
-        "description": "On 15/11/2026, a flood started in South Africa, lasting until 26/11/2026 (last update). The flood caused 1 deaths and 0 displaced .",
-        "updated": "2026-11-30T08:05:22+02:00"
+        "updated": "2026-12-01T02:58:44+02:00"
       }
     }
   ]

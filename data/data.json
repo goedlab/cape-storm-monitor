@@ -1,16 +1,16 @@
 {
   "status": "WATCH",
-  "last_updated": "2026-11-30T08:05:22+02:00",
-  "summary": "Cape Town: Clear sky · gusts 55 km/h",
+  "last_updated": "2026-12-01T02:58:44+02:00",
+  "summary": "Cape Town: Clear sky",
   "stats": {
-    "active_incidents": 3,
+    "active_incidents": 2,
     "roads_closed": 0,
     "shelters_open": 0,
     "areas_affected": 1
   },
   "incidents": [
     {
-      "id": "gdacs-3115",
+      "id": "gdacs-5626",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -20,11 +20,11 @@
       "description": "On 21/11/2026, a forest fire started in South Africa,  until 27/11/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034088",
-      "updated": "2026-11-30T08:05:22+02:00",
+      "updated": "2026-12-01T02:58:44+02:00",
       "active": true
     },
     {
-      "id": "gdacs-3115",
+      "id": "gdacs-5626",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -34,27 +34,13 @@
       "description": "On 18/11/2026, a forest fire started in South Africa,  until 28/11/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033985",
-      "updated": "2026-11-30T08:05:22+02:00",
-      "active": true
-    },
-    {
-      "id": "gdacs-9601",
-      "type": "flood",
-      "title": "Green flood alert in South Africa",
-      "area": "South Africa",
-      "lat": -33.9249,
-      "lng": 18.4241,
-      "severity": "WATCH",
-      "description": "On 15/11/2026, a flood started in South Africa, lasting until 26/11/2026 (last update). The flood caused 1 deaths and 0 displaced .",
-      "source": "GDACS",
-      "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104286",
-      "updated": "2026-11-30T08:05:22+02:00",
+      "updated": "2026-12-01T02:58:44+02:00",
       "active": true
     }
   ],
   "map_markers": [
     {
-      "id": "m-gdacs-3115",
+      "id": "m-gdacs-5626",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -62,19 +48,11 @@
       "severity": "WATCH"
     },
     {
-      "id": "m-gdacs-3115",
+      "id": "m-gdacs-5626",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
       "label": "Green forest fire notification in South Africa",
-      "severity": "WATCH"
-    },
-    {
-      "id": "m-gdacs-9601",
-      "type": "flood",
-      "lat": -33.9249,
-      "lng": 18.4241,
-      "label": "Green flood alert in South Africa",
       "severity": "WATCH"
     }
   ],
@@ -84,13 +62,6 @@
   "actions": {},
   "outlook": {},
   "seasonal_outlook": [
-    {
-      "month": "Dec 2026",
-      "precip_label": "drier than normal",
-      "temp_label": "near normal",
-      "precip_mm": 11,
-      "temp_c": 21.7
-    },
     {
       "month": "Jan 2027",
       "precip_label": "drier than normal",
@@ -125,6 +96,13 @@
       "temp_label": "near normal",
       "precip_mm": 15,
       "temp_c": 16.2
+    },
+    {
+      "month": "Jun 2027",
+      "precip_label": "drier than normal",
+      "temp_label": "warmer than normal",
+      "precip_mm": 0,
+      "temp_c": 22.7
     }
   ],
   "event": null,
