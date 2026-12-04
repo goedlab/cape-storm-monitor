@@ -1,16 +1,30 @@
 {
   "status": "WATCH",
-  "last_updated": "2026-12-03T08:11:21+02:00",
-  "summary": "Cape Town: Mainly clear · gusts 54 km/h",
+  "last_updated": "2026-12-04T09:29:25+02:00",
+  "summary": "Cape Town: Light drizzle · gusts 72 km/h · alerts: George",
   "stats": {
-    "active_incidents": 2,
+    "active_incidents": 3,
     "roads_closed": 0,
     "shelters_open": 0,
-    "areas_affected": 1
+    "areas_affected": 2
   },
   "incidents": [
     {
-      "id": "gdacs-1168",
+      "id": "om-wind-george",
+      "type": "wind",
+      "title": "Strong Wind Advisory – George (72 km/h gusts)",
+      "area": "George",
+      "lat": -33.9646,
+      "lng": 22.4608,
+      "severity": "WATCH",
+      "description": "Wind gusts of 72 km/h at George. Secure loose items and avoid exposed areas.",
+      "source": "Open-Meteo",
+      "source_url": "https://open-meteo.com",
+      "updated": "2026-12-04T09:29:22+02:00",
+      "active": true
+    },
+    {
+      "id": "gdacs-3469",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -20,11 +34,11 @@
       "description": "On 28/11/2026, a forest fire started in South Africa,  until 02/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034188",
-      "updated": "2026-12-03T08:11:21+02:00",
+      "updated": "2026-12-04T09:29:25+02:00",
       "active": true
     },
     {
-      "id": "gdacs-1168",
+      "id": "gdacs-3469",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -34,13 +48,21 @@
       "description": "On 18/11/2026, a forest fire started in South Africa,  until 01/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033985",
-      "updated": "2026-12-03T08:11:21+02:00",
+      "updated": "2026-12-04T09:29:25+02:00",
       "active": true
     }
   ],
   "map_markers": [
     {
-      "id": "m-gdacs-1168",
+      "id": "m-om-wind-george",
+      "type": "wind",
+      "lat": -33.9646,
+      "lng": 22.4608,
+      "label": "Strong Wind Advisory – George (72 km/h gusts)",
+      "severity": "WATCH"
+    },
+    {
+      "id": "m-gdacs-3469",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -48,7 +70,7 @@
       "severity": "WATCH"
     },
     {
-      "id": "m-gdacs-1168",
+      "id": "m-gdacs-3469",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
