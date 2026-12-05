@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated": "2026-12-04T22:17:05+02:00",
+  "generated": "2026-12-05T07:57:27+02:00",
   "features": [
     {
       "type": "Feature",
@@ -12,13 +12,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-5547",
+        "id": "gdacs-0101",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
         "description": "On 28/11/2026, a forest fire started in South Africa,  until 03/12/2026.",
-        "updated": "2026-12-04T22:17:05+02:00"
+        "updated": "2026-12-05T07:57:27+02:00"
       }
     },
     {
@@ -31,13 +31,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-5547",
+        "id": "gdacs-0101",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
         "description": "On 18/11/2026, a forest fire started in South Africa,  until 01/12/2026.",
-        "updated": "2026-12-04T22:17:05+02:00"
+        "updated": "2026-12-05T07:57:27+02:00"
       }
     }
   ]
