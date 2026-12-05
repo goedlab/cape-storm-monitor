@@ -1,16 +1,30 @@
 {
   "status": "WATCH",
-  "last_updated": "2026-12-05T07:57:27+02:00",
-  "summary": "Cape Town: Clear sky · gusts 60 km/h",
+  "last_updated": "2026-12-05T17:20:51+02:00",
+  "summary": "Cape Town: Clear sky · gusts 75 km/h",
   "stats": {
-    "active_incidents": 2,
+    "active_incidents": 3,
     "roads_closed": 0,
     "shelters_open": 0,
-    "areas_affected": 1
+    "areas_affected": 2
   },
   "incidents": [
     {
-      "id": "gdacs-0101",
+      "id": "om-wind-cape-town",
+      "type": "wind",
+      "title": "Strong Wind Advisory – Cape Town (75 km/h gusts)",
+      "area": "Cape Town",
+      "lat": -33.9249,
+      "lng": 18.4241,
+      "severity": "WATCH",
+      "description": "Wind gusts of 75 km/h at Cape Town. Secure loose items and avoid exposed areas.",
+      "source": "Open-Meteo",
+      "source_url": "https://open-meteo.com",
+      "updated": "2026-12-05T17:20:48+02:00",
+      "active": true
+    },
+    {
+      "id": "gdacs-8624",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -20,11 +34,11 @@
       "description": "On 28/11/2026, a forest fire started in South Africa,  until 03/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034188",
-      "updated": "2026-12-05T07:57:27+02:00",
+      "updated": "2026-12-05T17:20:51+02:00",
       "active": true
     },
     {
-      "id": "gdacs-0101",
+      "id": "gdacs-8624",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -34,13 +48,21 @@
       "description": "On 18/11/2026, a forest fire started in South Africa,  until 01/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033985",
-      "updated": "2026-12-05T07:57:27+02:00",
+      "updated": "2026-12-05T17:20:51+02:00",
       "active": true
     }
   ],
   "map_markers": [
     {
-      "id": "m-gdacs-0101",
+      "id": "m-om-wind-cape-town",
+      "type": "wind",
+      "lat": -33.9249,
+      "lng": 18.4241,
+      "label": "Strong Wind Advisory – Cape Town (75 km/h gusts)",
+      "severity": "WATCH"
+    },
+    {
+      "id": "m-gdacs-8624",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -48,7 +70,7 @@
       "severity": "WATCH"
     },
     {
-      "id": "m-gdacs-0101",
+      "id": "m-gdacs-8624",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -64,45 +86,45 @@
   "seasonal_outlook": [
     {
       "month": "Jan 2027",
-      "precip_label": "drier than normal",
+      "precip_label": "near normal",
       "temp_label": "near normal",
-      "precip_mm": 10,
-      "temp_c": 22.8
+      "precip_mm": 14,
+      "temp_c": 22.1
     },
     {
       "month": "Feb 2027",
       "precip_label": "drier than normal",
       "temp_label": "near normal",
-      "precip_mm": 4,
-      "temp_c": 22.4
+      "precip_mm": 10,
+      "temp_c": 21.9
     },
     {
       "month": "Mar 2027",
-      "precip_label": "wetter than normal",
+      "precip_label": "drier than normal",
       "temp_label": "near normal",
-      "precip_mm": 43,
-      "temp_c": 20.8
+      "precip_mm": 7,
+      "temp_c": 21.0
     },
     {
       "month": "Apr 2027",
       "precip_label": "drier than normal",
       "temp_label": "warmer than normal",
-      "precip_mm": 21,
-      "temp_c": 19.7
+      "precip_mm": 16,
+      "temp_c": 19.9
     },
     {
       "month": "May 2027",
       "precip_label": "drier than normal",
       "temp_label": "near normal",
-      "precip_mm": 15,
-      "temp_c": 16.2
+      "precip_mm": 23,
+      "temp_c": 16.5
     },
     {
       "month": "Jun 2027",
       "precip_label": "drier than normal",
-      "temp_label": "warmer than normal",
+      "temp_label": "near normal",
       "precip_mm": 0,
-      "temp_c": 20.4
+      "temp_c": 14.6
     }
   ],
   "event": null,
