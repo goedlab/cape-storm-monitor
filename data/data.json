@@ -1,7 +1,7 @@
 {
   "status": "WATCH",
-  "last_updated": "2026-12-06T01:49:06+02:00",
-  "summary": "Cape Town: Mainly clear · gusts 54 km/h",
+  "last_updated": "2026-12-06T07:45:35+02:00",
+  "summary": "Cape Town: Clear sky · gusts 45 km/h",
   "stats": {
     "active_incidents": 1,
     "roads_closed": 0,
@@ -10,7 +10,7 @@
   },
   "incidents": [
     {
-      "id": "gdacs-5715",
+      "id": "gdacs-2904",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -20,13 +20,13 @@
       "description": "On 28/11/2026, a forest fire started in South Africa,  until 05/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034188",
-      "updated": "2026-12-06T01:49:06+02:00",
+      "updated": "2026-12-06T07:45:35+02:00",
       "active": true
     }
   ],
   "map_markers": [
     {
-      "id": "m-gdacs-5715",
+      "id": "m-gdacs-2904",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -79,8 +79,8 @@
       "month": "Jun 2027",
       "precip_label": "drier than normal",
       "temp_label": "near normal",
-      "precip_mm": 0,
-      "temp_c": 14.6
+      "precip_mm": 5,
+      "temp_c": 14.5
     }
   ],
   "event": null,
