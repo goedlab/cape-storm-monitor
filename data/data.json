@@ -1,16 +1,30 @@
 {
   "status": "WATCH",
-  "last_updated": "2026-12-07T08:08:02+02:00",
-  "summary": "Cape Town: Clear sky",
+  "last_updated": "2026-12-08T03:13:40+02:00",
+  "summary": "Cape Town: Clear sky · gusts 68 km/h",
   "stats": {
-    "active_incidents": 1,
+    "active_incidents": 2,
     "roads_closed": 0,
     "shelters_open": 0,
-    "areas_affected": 1
+    "areas_affected": 2
   },
   "incidents": [
     {
-      "id": "gdacs-9970",
+      "id": "om-wind-cape-town",
+      "type": "wind",
+      "title": "Strong Wind Advisory – Cape Town (68 km/h gusts)",
+      "area": "Cape Town",
+      "lat": -33.9249,
+      "lng": 18.4241,
+      "severity": "WATCH",
+      "description": "Wind gusts of 68 km/h at Cape Town. Secure loose items and avoid exposed areas.",
+      "source": "Open-Meteo",
+      "source_url": "https://open-meteo.com",
+      "updated": "2026-12-08T03:13:38+02:00",
+      "active": true
+    },
+    {
+      "id": "gdacs-6801",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -20,13 +34,21 @@
       "description": "On 28/11/2026, a forest fire started in South Africa,  until 05/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034188",
-      "updated": "2026-12-07T08:08:02+02:00",
+      "updated": "2026-12-08T03:13:40+02:00",
       "active": true
     }
   ],
   "map_markers": [
     {
-      "id": "m-gdacs-9970",
+      "id": "m-om-wind-cape-town",
+      "type": "wind",
+      "lat": -33.9249,
+      "lng": 18.4241,
+      "label": "Strong Wind Advisory – Cape Town (68 km/h gusts)",
+      "severity": "WATCH"
+    },
+    {
+      "id": "m-gdacs-6801",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -79,8 +101,8 @@
       "month": "Jun 2027",
       "precip_label": "drier than normal",
       "temp_label": "near normal",
-      "precip_mm": 5,
-      "temp_c": 14.3
+      "precip_mm": 14,
+      "temp_c": 13.9
     }
   ],
   "event": null,
