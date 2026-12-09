@@ -1,7 +1,7 @@
 {
-  "status": "WARNING",
-  "last_updated": "2026-12-08T19:38:33+02:00",
-  "summary": "Cape Town: Clear sky · gusts 90 km/h",
+  "status": "WATCH",
+  "last_updated": "2026-12-09T05:11:41+02:00",
+  "summary": "Cape Town: Mainly clear · gusts 74 km/h",
   "stats": {
     "active_incidents": 2,
     "roads_closed": 0,
@@ -12,19 +12,19 @@
     {
       "id": "om-wind-cape-town",
       "type": "wind",
-      "title": "Strong Wind Advisory – Cape Town (90 km/h gusts)",
+      "title": "Strong Wind Advisory – Cape Town (74 km/h gusts)",
       "area": "Cape Town",
       "lat": -33.9249,
       "lng": 18.4241,
-      "severity": "WARNING",
-      "description": "Wind gusts of 90 km/h at Cape Town. Secure loose items and avoid exposed areas.",
+      "severity": "WATCH",
+      "description": "Wind gusts of 74 km/h at Cape Town. Secure loose items and avoid exposed areas.",
       "source": "Open-Meteo",
       "source_url": "https://open-meteo.com",
-      "updated": "2026-12-08T19:38:31+02:00",
+      "updated": "2026-12-09T05:11:38+02:00",
       "active": true
     },
     {
-      "id": "gdacs-7689",
+      "id": "gdacs-9560",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -34,7 +34,7 @@
       "description": "On 28/11/2026, a forest fire started in South Africa,  until 05/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034188",
-      "updated": "2026-12-08T19:38:33+02:00",
+      "updated": "2026-12-09T05:11:41+02:00",
       "active": true
     }
   ],
@@ -44,11 +44,11 @@
       "type": "wind",
       "lat": -33.9249,
       "lng": 18.4241,
-      "label": "Strong Wind Advisory – Cape Town (90 km/h gusts)",
-      "severity": "WARNING"
+      "label": "Strong Wind Advisory – Cape Town (74 km/h gusts)",
+      "severity": "WATCH"
     },
     {
-      "id": "m-gdacs-7689",
+      "id": "m-gdacs-9560",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -102,7 +102,7 @@
       "precip_label": "drier than normal",
       "temp_label": "near normal",
       "precip_mm": 14,
-      "temp_c": 13.9
+      "temp_c": 13.5
     }
   ],
   "event": null,
