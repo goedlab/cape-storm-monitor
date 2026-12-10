@@ -1,7 +1,7 @@
 {
-  "status": "WATCH",
-  "last_updated": "2026-12-09T21:56:25+02:00",
-  "summary": "Cape Town: Clear sky · gusts 41 km/h",
+  "status": "ALL_CLEAR",
+  "last_updated": "2026-12-10T14:56:04+02:00",
+  "summary": "Cape Town: Clear sky · gusts 46 km/h",
   "stats": {
     "active_incidents": 1,
     "roads_closed": 0,
@@ -79,8 +79,8 @@
       "month": "Jun 2027",
       "precip_label": "drier than normal",
       "temp_label": "near normal",
-      "precip_mm": 14,
-      "temp_c": 13.5
+      "precip_mm": 16,
+      "temp_c": 13.3
     }
   ],
   "event": null,
