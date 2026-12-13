@@ -1,16 +1,44 @@
 {
   "status": "WATCH",
-  "last_updated": "2026-12-12T23:31:40+02:00",
-  "summary": "Cape Town: Clear sky",
+  "last_updated": "2026-12-13T13:37:37+02:00",
+  "summary": "Cape Town: Clear sky · gusts 63 km/h",
   "stats": {
-    "active_incidents": 3,
+    "active_incidents": 5,
     "roads_closed": 0,
     "shelters_open": 0,
-    "areas_affected": 1
+    "areas_affected": 2
   },
   "incidents": [
     {
-      "id": "gdacs-5934",
+      "id": "om-wind-cape-town",
+      "type": "wind",
+      "title": "Strong Wind Advisory – Cape Town (63 km/h gusts)",
+      "area": "Cape Town",
+      "lat": -33.9249,
+      "lng": 18.4241,
+      "severity": "WATCH",
+      "description": "Wind gusts of 63 km/h at Cape Town. Secure loose items and avoid exposed areas.",
+      "source": "Open-Meteo",
+      "source_url": "https://open-meteo.com",
+      "updated": "2026-12-13T13:37:34+02:00",
+      "active": true
+    },
+    {
+      "id": "gdacs-0241",
+      "type": "storm",
+      "title": "Green forest fire notification in South Africa",
+      "area": "South Africa",
+      "lat": -33.9249,
+      "lng": 18.4241,
+      "severity": "WATCH",
+      "description": "On 11/12/2026, a forest fire started in South Africa,  until 13/12/2026.",
+      "source": "GDACS",
+      "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
+      "updated": "2026-12-13T13:37:37+02:00",
+      "active": true
+    },
+    {
+      "id": "gdacs-0241",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -20,11 +48,11 @@
       "description": "On 09/12/2026, a forest fire started in South Africa,  until 12/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034411",
-      "updated": "2026-12-12T23:31:40+02:00",
+      "updated": "2026-12-13T13:37:37+02:00",
       "active": true
     },
     {
-      "id": "gdacs-5934",
+      "id": "gdacs-0241",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -34,11 +62,11 @@
       "description": "On 07/12/2026, a forest fire started in South Africa,  until 12/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034416",
-      "updated": "2026-12-12T23:31:40+02:00",
+      "updated": "2026-12-13T13:37:37+02:00",
       "active": true
     },
     {
-      "id": "gdacs-5934",
+      "id": "gdacs-0241",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -48,13 +76,21 @@
       "description": "On 06/12/2026, a forest fire started in South Africa,  until 11/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034368",
-      "updated": "2026-12-12T23:31:40+02:00",
+      "updated": "2026-12-13T13:37:37+02:00",
       "active": true
     }
   ],
   "map_markers": [
     {
-      "id": "m-gdacs-5934",
+      "id": "m-om-wind-cape-town",
+      "type": "wind",
+      "lat": -33.9249,
+      "lng": 18.4241,
+      "label": "Strong Wind Advisory – Cape Town (63 km/h gusts)",
+      "severity": "WATCH"
+    },
+    {
+      "id": "m-gdacs-0241",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -62,7 +98,7 @@
       "severity": "WATCH"
     },
     {
-      "id": "m-gdacs-5934",
+      "id": "m-gdacs-0241",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -70,7 +106,15 @@
       "severity": "WATCH"
     },
     {
-      "id": "m-gdacs-5934",
+      "id": "m-gdacs-0241",
+      "type": "storm",
+      "lat": -33.9249,
+      "lng": 18.4241,
+      "label": "Green forest fire notification in South Africa",
+      "severity": "WATCH"
+    },
+    {
+      "id": "m-gdacs-0241",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -124,7 +168,7 @@
       "precip_label": "drier than normal",
       "temp_label": "near normal",
       "precip_mm": 34,
-      "temp_c": 13.4
+      "temp_c": 13.3
     }
   ],
   "event": null,
