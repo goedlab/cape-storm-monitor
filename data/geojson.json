@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated": "2026-12-16T03:53:28+02:00",
+  "generated": "2026-12-16T18:40:49+02:00",
   "features": [
     {
       "type": "Feature",
@@ -12,13 +12,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-7506",
+        "id": "gdacs-3546",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
         "description": "On 11/12/2026, a forest fire started in South Africa,  until 15/12/2026.",
-        "updated": "2026-12-16T03:53:28+02:00"
+        "updated": "2026-12-16T18:40:49+02:00"
       }
     },
     {
@@ -31,13 +31,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-7506",
+        "id": "gdacs-3546",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
-        "description": "On 11/12/2026, a forest fire started in South Africa,  until 15/12/2026.",
-        "updated": "2026-12-16T03:53:28+02:00"
+        "description": "On 11/12/2026, a forest fire started in South Africa,  until 16/12/2026.",
+        "updated": "2026-12-16T18:40:49+02:00"
       }
     },
     {
@@ -50,13 +50,32 @@
         ]
       },
       "properties": {
-        "id": "gdacs-7506",
+        "id": "gdacs-3546",
+        "type": "storm",
+        "title": "Green forest fire notification in South Africa",
+        "area": "South Africa",
+        "severity": "WATCH",
+        "description": "On 10/12/2026, a forest fire started in South Africa,  until 16/12/2026.",
+        "updated": "2026-12-16T18:40:49+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4241,
+          -33.9249
+        ]
+      },
+      "properties": {
+        "id": "gdacs-3546",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
         "description": "On 09/12/2026, a forest fire started in South Africa,  until 13/12/2026.",
-        "updated": "2026-12-16T03:53:28+02:00"
+        "updated": "2026-12-16T18:40:49+02:00"
       }
     },
     {
@@ -69,13 +88,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-7506",
+        "id": "gdacs-3546",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
         "description": "On 07/12/2026, a forest fire started in South Africa,  until 13/12/2026.",
-        "updated": "2026-12-16T03:53:28+02:00"
+        "updated": "2026-12-16T18:40:49+02:00"
       }
     }
   ]

@@ -1,16 +1,16 @@
 {
   "status": "WATCH",
-  "last_updated": "2026-12-16T03:53:28+02:00",
-  "summary": "Cape Town: Clear sky · gusts 41 km/h",
+  "last_updated": "2026-12-16T18:40:49+02:00",
+  "summary": "Cape Town: Clear sky · gusts 51 km/h",
   "stats": {
-    "active_incidents": 4,
+    "active_incidents": 5,
     "roads_closed": 0,
     "shelters_open": 0,
     "areas_affected": 1
   },
   "incidents": [
     {
-      "id": "gdacs-7506",
+      "id": "gdacs-3546",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -20,25 +20,39 @@
       "description": "On 11/12/2026, a forest fire started in South Africa,  until 15/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034507",
-      "updated": "2026-12-16T03:53:28+02:00",
+      "updated": "2026-12-16T18:40:49+02:00",
       "active": true
     },
     {
-      "id": "gdacs-7506",
+      "id": "gdacs-3546",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
       "lat": -33.9249,
       "lng": 18.4241,
       "severity": "WATCH",
-      "description": "On 11/12/2026, a forest fire started in South Africa,  until 15/12/2026.",
+      "description": "On 11/12/2026, a forest fire started in South Africa,  until 16/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
-      "updated": "2026-12-16T03:53:28+02:00",
+      "updated": "2026-12-16T18:40:49+02:00",
       "active": true
     },
     {
-      "id": "gdacs-7506",
+      "id": "gdacs-3546",
+      "type": "storm",
+      "title": "Green forest fire notification in South Africa",
+      "area": "South Africa",
+      "lat": -33.9249,
+      "lng": 18.4241,
+      "severity": "WATCH",
+      "description": "On 10/12/2026, a forest fire started in South Africa,  until 16/12/2026.",
+      "source": "GDACS",
+      "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034527",
+      "updated": "2026-12-16T18:40:49+02:00",
+      "active": true
+    },
+    {
+      "id": "gdacs-3546",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -48,11 +62,11 @@
       "description": "On 09/12/2026, a forest fire started in South Africa,  until 13/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034411",
-      "updated": "2026-12-16T03:53:28+02:00",
+      "updated": "2026-12-16T18:40:49+02:00",
       "active": true
     },
     {
-      "id": "gdacs-7506",
+      "id": "gdacs-3546",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -62,13 +76,13 @@
       "description": "On 07/12/2026, a forest fire started in South Africa,  until 13/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034416",
-      "updated": "2026-12-16T03:53:28+02:00",
+      "updated": "2026-12-16T18:40:49+02:00",
       "active": true
     }
   ],
   "map_markers": [
     {
-      "id": "m-gdacs-7506",
+      "id": "m-gdacs-3546",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -76,7 +90,7 @@
       "severity": "WATCH"
     },
     {
-      "id": "m-gdacs-7506",
+      "id": "m-gdacs-3546",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -84,7 +98,7 @@
       "severity": "WATCH"
     },
     {
-      "id": "m-gdacs-7506",
+      "id": "m-gdacs-3546",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -92,7 +106,15 @@
       "severity": "WATCH"
     },
     {
-      "id": "m-gdacs-7506",
+      "id": "m-gdacs-3546",
+      "type": "storm",
+      "lat": -33.9249,
+      "lng": 18.4241,
+      "label": "Green forest fire notification in South Africa",
+      "severity": "WATCH"
+    },
+    {
+      "id": "m-gdacs-3546",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
