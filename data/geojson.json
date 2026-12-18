@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated": "2026-12-18T05:54:25+02:00",
+  "generated": "2026-12-18T13:57:51+02:00",
   "features": [
     {
       "type": "Feature",
@@ -14,11 +14,11 @@
       "properties": {
         "id": "om-wind-cape-town",
         "type": "wind",
-        "title": "Strong Wind Advisory – Cape Town (64 km/h gusts)",
+        "title": "Strong Wind Advisory – Cape Town (63 km/h gusts)",
         "area": "Cape Town",
         "severity": "WATCH",
-        "description": "Wind gusts of 64 km/h at Cape Town. Secure loose items and avoid exposed areas.",
-        "updated": "2026-12-17T23:45:52+02:00"
+        "description": "Wind gusts of 63 km/h at Cape Town. Secure loose items and avoid exposed areas.",
+        "updated": "2026-12-18T13:57:48+02:00"
       }
     },
     {
@@ -31,13 +31,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-7320",
+        "id": "gdacs-0939",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
         "description": "On 11/12/2026, a forest fire started in South Africa,  until 17/12/2026.",
-        "updated": "2026-12-17T23:45:56+02:00"
+        "updated": "2026-12-18T13:57:51+02:00"
       }
     },
     {
@@ -50,13 +50,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-7320",
+        "id": "gdacs-0939",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
-        "description": "On 11/12/2026, a forest fire started in South Africa,  until 16/12/2026.",
-        "updated": "2026-12-17T23:45:56+02:00"
+        "description": "On 11/12/2026, a forest fire started in South Africa,  until 17/12/2026.",
+        "updated": "2026-12-18T13:57:51+02:00"
       }
     },
     {
@@ -69,13 +69,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-7320",
+        "id": "gdacs-0939",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
         "description": "On 10/12/2026, a forest fire started in South Africa,  until 17/12/2026.",
-        "updated": "2026-12-17T23:45:56+02:00"
+        "updated": "2026-12-18T13:57:51+02:00"
       }
     },
     {
@@ -88,51 +88,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-7320",
+        "id": "gdacs-0939",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
-        "description": "On 10/12/2026, a forest fire started in South Africa,  until 16/12/2026.",
-        "updated": "2026-12-17T23:45:56+02:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.4241,
-          -33.9249
-        ]
-      },
-      "properties": {
-        "id": "gdacs-7320",
-        "type": "storm",
-        "title": "Green forest fire notification in South Africa",
-        "area": "South Africa",
-        "severity": "WATCH",
-        "description": "On 09/12/2026, a forest fire started in South Africa,  until 13/12/2026.",
-        "updated": "2026-12-17T23:45:56+02:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.4241,
-          -33.9249
-        ]
-      },
-      "properties": {
-        "id": "gdacs-7320",
-        "type": "storm",
-        "title": "Green forest fire notification in South Africa",
-        "area": "South Africa",
-        "severity": "WATCH",
-        "description": "On 07/12/2026, a forest fire started in South Africa,  until 13/12/2026.",
-        "updated": "2026-12-17T23:45:56+02:00"
+        "description": "On 10/12/2026, a forest fire started in South Africa,  until 17/12/2026.",
+        "updated": "2026-12-18T13:57:51+02:00"
       }
     }
   ]
