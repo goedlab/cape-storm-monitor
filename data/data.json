@@ -1,7 +1,7 @@
 {
   "status": "WATCH",
-  "last_updated": "2026-12-19T22:51:58+02:00",
-  "summary": "Cape Town: Clear sky",
+  "last_updated": "2026-12-20T05:37:38+02:00",
+  "summary": "Cape Town: Rain showers · 0.6 mm rain",
   "stats": {
     "active_incidents": 4,
     "roads_closed": 0,
@@ -10,7 +10,7 @@
   },
   "incidents": [
     {
-      "id": "gdacs-5905",
+      "id": "gdacs-2797",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -20,11 +20,11 @@
       "description": "On 11/12/2026, a forest fire started in South Africa,  until 17/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433",
-      "updated": "2026-12-19T22:51:58+02:00",
+      "updated": "2026-12-20T05:37:38+02:00",
       "active": true
     },
     {
-      "id": "gdacs-5905",
+      "id": "gdacs-2797",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -34,25 +34,11 @@
       "description": "On 11/12/2026, a forest fire started in South Africa,  until 17/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034507",
-      "updated": "2026-12-19T22:51:58+02:00",
+      "updated": "2026-12-20T05:37:38+02:00",
       "active": true
     },
     {
-      "id": "gdacs-5905",
-      "type": "storm",
-      "title": "Green forest fire notification in South Africa",
-      "area": "South Africa",
-      "lat": -33.9249,
-      "lng": 18.4241,
-      "severity": "WATCH",
-      "description": "On 10/12/2026, a forest fire started in South Africa,  until 17/12/2026.",
-      "source": "GDACS",
-      "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034527",
-      "updated": "2026-12-19T22:51:58+02:00",
-      "active": true
-    },
-    {
-      "id": "gdacs-5905",
+      "id": "gdacs-2797",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -62,13 +48,27 @@
       "description": "On 10/12/2026, a forest fire started in South Africa,  until 18/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034549",
-      "updated": "2026-12-19T22:51:58+02:00",
+      "updated": "2026-12-20T05:37:38+02:00",
+      "active": true
+    },
+    {
+      "id": "gdacs-2797",
+      "type": "storm",
+      "title": "Green forest fire notification in South Africa",
+      "area": "South Africa",
+      "lat": -33.9249,
+      "lng": 18.4241,
+      "severity": "WATCH",
+      "description": "On 10/12/2026, a forest fire started in South Africa,  until 17/12/2026.",
+      "source": "GDACS",
+      "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034527",
+      "updated": "2026-12-20T05:37:38+02:00",
       "active": true
     }
   ],
   "map_markers": [
     {
-      "id": "m-gdacs-5905",
+      "id": "m-gdacs-2797",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -76,7 +76,7 @@
       "severity": "WATCH"
     },
     {
-      "id": "m-gdacs-5905",
+      "id": "m-gdacs-2797",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -84,7 +84,7 @@
       "severity": "WATCH"
     },
     {
-      "id": "m-gdacs-5905",
+      "id": "m-gdacs-2797",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -92,7 +92,7 @@
       "severity": "WATCH"
     },
     {
-      "id": "m-gdacs-5905",
+      "id": "m-gdacs-2797",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
@@ -145,7 +145,7 @@
       "month": "Jun 2027",
       "precip_label": "drier than normal",
       "temp_label": "near normal",
-      "precip_mm": 42,
+      "precip_mm": 45,
       "temp_c": 13.2
     }
   ],
