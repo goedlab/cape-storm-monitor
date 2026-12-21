@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated": "2026-12-20T23:04:00+02:00",
+  "generated": "2026-12-21T05:54:53+02:00",
   "features": [
     {
       "type": "Feature",
@@ -12,13 +12,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-0733",
+        "id": "gdacs-1867",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
         "description": "On 11/12/2026, a forest fire started in South Africa,  until 17/12/2026.",
-        "updated": "2026-12-20T23:04:00+02:00"
+        "updated": "2026-12-21T05:54:53+02:00"
       }
     },
     {
@@ -31,13 +31,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-0733",
+        "id": "gdacs-1867",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
         "description": "On 11/12/2026, a forest fire started in South Africa,  until 17/12/2026.",
-        "updated": "2026-12-20T23:04:00+02:00"
+        "updated": "2026-12-21T05:54:53+02:00"
       }
     },
     {
@@ -50,13 +50,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-0733",
+        "id": "gdacs-1867",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
         "description": "On 10/12/2026, a forest fire started in South Africa,  until 18/12/2026.",
-        "updated": "2026-12-20T23:04:00+02:00"
+        "updated": "2026-12-21T05:54:53+02:00"
       }
     },
     {
@@ -69,13 +69,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-0733",
+        "id": "gdacs-1867",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
         "description": "On 10/12/2026, a forest fire started in South Africa,  until 17/12/2026.",
-        "updated": "2026-12-20T23:04:00+02:00"
+        "updated": "2026-12-21T05:54:53+02:00"
       }
     }
   ]
