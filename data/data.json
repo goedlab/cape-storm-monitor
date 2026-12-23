@@ -1,7 +1,7 @@
 {
-  "status": "WATCH",
-  "last_updated": "2026-12-23T06:44:50+02:00",
-  "summary": "Cape Town: Mainly clear · gusts 66 km/h",
+  "status": "WARNING",
+  "last_updated": "2026-12-23T15:04:35+02:00",
+  "summary": "Cape Town: Clear sky · gusts 94 km/h",
   "stats": {
     "active_incidents": 2,
     "roads_closed": 0,
@@ -12,19 +12,19 @@
     {
       "id": "om-wind-cape-town",
       "type": "wind",
-      "title": "Strong Wind Advisory – Cape Town (66 km/h gusts)",
+      "title": "Strong Wind Advisory – Cape Town (94 km/h gusts)",
       "area": "Cape Town",
       "lat": -33.9249,
       "lng": 18.4241,
-      "severity": "WATCH",
-      "description": "Wind gusts of 66 km/h at Cape Town. Secure loose items and avoid exposed areas.",
+      "severity": "WARNING",
+      "description": "Wind gusts of 94 km/h at Cape Town. Secure loose items and avoid exposed areas.",
       "source": "Open-Meteo",
       "source_url": "https://open-meteo.com",
-      "updated": "2026-12-23T06:44:47+02:00",
+      "updated": "2026-12-23T15:04:32+02:00",
       "active": true
     },
     {
-      "id": "gdacs-8786",
+      "id": "gdacs-6163",
       "type": "storm",
       "title": "Green forest fire notification in South Africa",
       "area": "South Africa",
@@ -34,7 +34,7 @@
       "description": "On 10/12/2026, a forest fire started in South Africa,  until 20/12/2026.",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034549",
-      "updated": "2026-12-23T06:44:50+02:00",
+      "updated": "2026-12-23T15:04:35+02:00",
       "active": true
     }
   ],
@@ -44,11 +44,11 @@
       "type": "wind",
       "lat": -33.9249,
       "lng": 18.4241,
-      "label": "Strong Wind Advisory – Cape Town (66 km/h gusts)",
-      "severity": "WATCH"
+      "label": "Strong Wind Advisory – Cape Town (94 km/h gusts)",
+      "severity": "WARNING"
     },
     {
-      "id": "m-gdacs-8786",
+      "id": "m-gdacs-6163",
       "type": "storm",
       "lat": -33.9249,
       "lng": 18.4241,
