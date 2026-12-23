@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated": "2026-12-23T00:43:52+02:00",
+  "generated": "2026-12-23T06:44:50+02:00",
   "features": [
     {
       "type": "Feature",
@@ -14,11 +14,11 @@
       "properties": {
         "id": "om-wind-cape-town",
         "type": "wind",
-        "title": "Strong Wind Advisory – Cape Town (64 km/h gusts)",
+        "title": "Strong Wind Advisory – Cape Town (66 km/h gusts)",
         "area": "Cape Town",
         "severity": "WATCH",
-        "description": "Wind gusts of 64 km/h at Cape Town. Secure loose items and avoid exposed areas.",
-        "updated": "2026-12-23T00:43:49+02:00"
+        "description": "Wind gusts of 66 km/h at Cape Town. Secure loose items and avoid exposed areas.",
+        "updated": "2026-12-23T06:44:47+02:00"
       }
     },
     {
@@ -31,13 +31,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-0040",
+        "id": "gdacs-8786",
         "type": "storm",
         "title": "Green forest fire notification in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
         "description": "On 10/12/2026, a forest fire started in South Africa,  until 20/12/2026.",
-        "updated": "2026-12-23T00:43:52+02:00"
+        "updated": "2026-12-23T06:44:50+02:00"
       }
     }
   ]
