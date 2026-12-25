@@ -1,7 +1,7 @@
 {
   "status": "WATCH",
-  "last_updated": "2026-12-25T06:36:34+02:00",
-  "summary": "Cape Town: Clear sky",
+  "last_updated": "2026-12-25T15:01:21+02:00",
+  "summary": "Cape Town: Clear sky · gusts 46 km/h",
   "stats": {
     "active_incidents": 1,
     "roads_closed": 0,
@@ -10,7 +10,7 @@
   },
   "incidents": [
     {
-      "id": "gdacs-5709",
+      "id": "gdacs-2712",
       "type": "flood",
       "title": "Green flood alert in South Africa",
       "area": "South Africa",
@@ -20,13 +20,13 @@
       "description": "On 19/12/2026, a flood started in South Africa, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
       "source": "GDACS",
       "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104330",
-      "updated": "2026-12-25T06:36:34+02:00",
+      "updated": "2026-12-25T15:01:21+02:00",
       "active": true
     }
   ],
   "map_markers": [
     {
-      "id": "m-gdacs-5709",
+      "id": "m-gdacs-2712",
       "type": "flood",
       "lat": -33.9249,
       "lng": 18.4241,

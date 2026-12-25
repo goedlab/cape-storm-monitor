@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated": "2026-12-25T06:36:34+02:00",
+  "generated": "2026-12-25T15:01:21+02:00",
   "features": [
     {
       "type": "Feature",
@@ -12,13 +12,13 @@
         ]
       },
       "properties": {
-        "id": "gdacs-5709",
+        "id": "gdacs-2712",
         "type": "flood",
         "title": "Green flood alert in South Africa",
         "area": "South Africa",
         "severity": "WATCH",
         "description": "On 19/12/2026, a flood started in South Africa, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-        "updated": "2026-12-25T06:36:34+02:00"
+        "updated": "2026-12-25T15:01:21+02:00"
       }
     }
   ]
