@@ -1,7 +1,7 @@
 {
-  "status": "WATCH",
-  "last_updated": "2026-12-26T00:28:14+02:00",
-  "summary": "Cape Town: Clear sky",
+  "status": "ALL_CLEAR",
+  "last_updated": "2026-12-26T06:32:57+02:00",
+  "summary": "Cape Town: Mainly clear",
   "stats": {
     "active_incidents": 1,
     "roads_closed": 0,
@@ -80,7 +80,7 @@
       "precip_label": "drier than normal",
       "temp_label": "near normal",
       "precip_mm": 65,
-      "temp_c": 13.5
+      "temp_c": 13.4
     }
   ],
   "event": null,
