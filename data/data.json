@@ -1,7 +1,7 @@
 {
   "status": "ALL_CLEAR",
-  "last_updated": "2026-12-27T23:52:20+02:00",
-  "summary": "Cape Town: Overcast",
+  "last_updated": "2026-12-28T06:44:04+02:00",
+  "summary": "Cape Town: Overcast · gusts 60 km/h",
   "stats": {
     "active_incidents": 1,
     "roads_closed": 0,
@@ -80,7 +80,7 @@
       "precip_label": "drier than normal",
       "temp_label": "near normal",
       "precip_mm": 65,
-      "temp_c": 13.4
+      "temp_c": 13.5
     }
   ],
   "event": null,
