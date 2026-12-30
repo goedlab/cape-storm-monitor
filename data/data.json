@@ -1,6 +1,6 @@
 {
   "status": "ALL_CLEAR",
-  "last_updated": "2026-12-30T01:04:05+02:00",
+  "last_updated": "2026-12-30T06:53:59+02:00",
   "summary": "Cape Town: Clear sky",
   "stats": {
     "active_incidents": 1,
@@ -80,7 +80,7 @@
       "precip_label": "drier than normal",
       "temp_label": "near normal",
       "precip_mm": 65,
-      "temp_c": 13.5
+      "temp_c": 13.6
     }
   ],
   "event": null,
