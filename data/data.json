@@ -1,7 +1,7 @@
 {
-  "status": "ALL_CLEAR",
-  "last_updated": "2027-01-01T07:19:09+02:00",
-  "summary": "Cape Town: Light drizzle",
+  "status": "WATCH",
+  "last_updated": "2027-01-01T16:29:05+02:00",
+  "summary": "Cape Town: Clear sky · gusts 77 km/h",
   "stats": {
     "active_incidents": 1,
     "roads_closed": 0,
@@ -12,15 +12,15 @@
     {
       "id": "om-wind-cape-town",
       "type": "wind",
-      "title": "Strong Wind Advisory – Cape Town (69 km/h gusts)",
+      "title": "Strong Wind Advisory – Cape Town (77 km/h gusts)",
       "area": "Cape Town",
       "lat": -33.9249,
       "lng": 18.4241,
       "severity": "WATCH",
-      "description": "Wind gusts of 69 km/h at Cape Town. Secure loose items and avoid exposed areas.",
+      "description": "Wind gusts of 77 km/h at Cape Town. Secure loose items and avoid exposed areas.",
       "source": "Open-Meteo",
       "source_url": "https://open-meteo.com",
-      "updated": "2026-12-28T17:32:46+02:00",
+      "updated": "2027-01-01T16:29:03+02:00",
       "active": true
     }
   ],
@@ -30,7 +30,7 @@
       "type": "wind",
       "lat": -33.9249,
       "lng": 18.4241,
-      "label": "Strong Wind Advisory – Cape Town (69 km/h gusts)",
+      "label": "Strong Wind Advisory – Cape Town (77 km/h gusts)",
       "severity": "WATCH"
     }
   ],
